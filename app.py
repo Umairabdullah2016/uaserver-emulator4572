@@ -18,7 +18,7 @@ if os.path.exists(HTML_FILE_PATH):
     
     # Embed the HTML content using the Streamlit component
     # The 'scrolling=True' is helpful if your app is larger than the set height
-    html(html_content, height=APP_HEIGHT, width=APP_WIDTH, scrolling=False)
+    html(html_content, scrolling=False)
     
 else:
     st.error(f"Error: Could not find the file '{HTML_FILE_PATH}'. Make sure both 'app.py' and 'index.html' are committed to the repository.")
